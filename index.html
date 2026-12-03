@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Taller Serviasociados | Mantenimiento Automotriz</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container nav-container">
+      <a href="#" class="logo">Servi<span>Asociados</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">&#9776;</button>
+      <nav class="nav" id="navMenu">
+        <a href="#inicio">Inicio</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#agendar" class="btn-nav">Agendar Cita</a>
+      </nav>
+    </div>
+  </header>
+
+  <section id="inicio" class="hero">
+    <div class="container hero-content">
+      <span class="tag">Expansión Digital &bull; Servicio Automotriz</span>
+      <h1>Cuidamos tu vehículo con precisión y respaldo</h1>
+      <p>Especialistas en mantenimiento preventivo y correctivo. Diagnóstico confiable y atención oportuna para mantener tu auto siempre en marcha.</p>
+      <div class="hero-actions">
+        <a href="#agendar" class="btn btn-primary">Solicitar Revisión</a>
+        <a href="#servicios" class="btn btn-secondary">Ver Servicios</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="servicios" class="services">
+    <div class="container">
+      <div class="section-header">
+        <h2>Nuestros Servicios</h2>
+        <p>Soluciones integrales adaptadas a las necesidades de tu automóvil</p>
+        <div class="filter-buttons">
+          <button class="filter-btn active" data-filter="todos">Todos</button>
+          <button class="filter-btn" data-filter="preventivo">Preventivo</button>
+          <button class="filter-btn" data-filter="correctivo">Correctivo</button>
+        </div>
+      </div>
+
+      <div class="services-grid" id="servicesGrid">
+        <article class="card" data-category="preventivo">
+          <span class="badge badge-prev">Preventivo</span>
+          <h3>Cambio de Aceite y Filtros</h3>
+          <p>Lubricación sintética o semisintética con reemplazo de filtros de aire, aceite y combustible.</p>
+        </article>
+
+        <article class="card" data-category="preventivo">
+          <span class="badge badge-prev">Preventivo</span>
+          <h3>Alineación y Balanceo</h3>
+          <p>Ajuste de ángulos de dirección y equilibrado de ruedas para mayor estabilidad y vida útil de llantas.</p>
+        </article>
+
+        <article class="card" data-category="preventivo">
+          <span class="badge badge-prev">Preventivo</span>
+          <h3>Revisión de Frenos</h3>
+          <p>Inspección de pastillas, discos, bandas y nivel de líquido para garantizar frenado seguro.</p>
+        </article>
+
+        <article class="card" data-category="correctivo">
+          <span class="badge badge-corr">Correctivo</span>
+          <h3>Diagnóstico por Escáner</h3>
+          <p>Lectura computarizada de códigos de falla electrónicos y sensores del motor.</p>
+        </article>
+
+        <article class="card" data-category="correctivo">
+          <span class="badge badge-corr">Correctivo</span>
+          <h3>Suspensión y Dirección</h3>
+          <p>Cambio de amortiguadores, terminales, rótulas y reparación del tren delantero.</p>
+        </article>
+
+        <article class="card" data-category="correctivo">
+          <span class="badge badge-corr">Correctivo</span>
+          <h3>Sincronización y Motor</h3>
+          <p>Limpieza de inyectores, cambio de bujías, correa de repartición y reparación general.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="nosotros" class="about">
+    <div class="container about-grid">
+      <div>
+        <h2>¿Por qué elegir Taller Serviasociados?</h2>
+        <p>Damos el salto al entorno digital para acercar nuestra experiencia mecánica a más conductores, facilitando cotizaciones rápidas y transparencia en cada reparación.</p>
+        <ul class="benefits">
+          <li><strong>Diagnóstico honesto:</strong> Explicamos cada falla antes de intervenir.</li>
+          <li><strong>Repuestos garantizados:</strong> Trabajamos con marcas certificadas.</li>
+          <li><strong>Atención ágil:</strong> Agendamiento digital sin filas innecesarias.</li>
+        </ul>
+      </div>
+      <div class="stats-box">
+        <div class="stat">
+          <h3>+10</h3>
+          <p>Años de experiencia</p>
+        </div>
+        <div class="stat">
+          <h3>100%</h3>
+          <p>Garantía en mano de obra</p>
+        </div>
+        <div class="stat">
+          <h3>24h</h3>
+          <p>Respuesta a solicitudes</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="agendar" class="booking">
+    <div class="container booking-wrapper">
+      <div class="booking-info">
+        <h2>Agenda tu cita en línea</h2>
+        <p>Completa el formulario y uno de nuestros asesores técnicos confirmará tu horario de atención.</p>
+        <div class="contact-details">
+          <p><strong>Horario:</strong> Lunes a Sábado, 7:30 a.m. - 6:00 p.m.</p>
+          <p><strong>Teléfono:</strong> (602) 443-4188</p>
+          <p><strong>Ubicación:</strong> Barrio El Troncal, Calle 4 # 12-29</p>
+        </div>
+      </div>
+
+      <form class="booking-form" id="bookingForm">
+        <div class="form-group">
+          <label for="nombre">Nombre completo</label>
+          <input type="text" id="nombre" required placeholder="Ej. Carlos Mendoza">
+        </div>
+        <div class="form-group">
+          <label for="telefono">Teléfono / WhatsApp</label>
+          <input type="tel" id="telefono" required placeholder="Ej. 310 456 7890">
+        </div>
+        <div class="form-group">
+          <label for="vehiculo">Vehículo (Marca y Modelo)</label>
+          <input type="text" id="vehiculo" required placeholder="Ej. Mazda 3 2019">
+        </div>
+        <div class="form-group">
+          <label for="servicio">Tipo de servicio</label>
+          <select id="servicio" required>
+            <option value="">Selecciona una opción</option>
+            <option value="Mantenimiento Preventivo">Mantenimiento Preventivo</option>
+            <option value="Mantenimiento Correctivo">Mantenimiento Correctivo</option>
+            <option value="Diagnóstico General">Diagnóstico General</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-primary full-width">Confirmar Solicitud</button>
+        <p class="form-message" id="formMessage"></p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>&copy; 2026 Taller Serviasociados. Todos los derechos reservados.</p>
+      <p>Proyecto Académico - Desarrollo Web</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
